@@ -1,69 +1,68 @@
-# React + TypeScript + Vite
+# UI Components Demo 🚀
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project contains two reusable React components built with **React, TypeScript, TailwindCSS, and Storybook**.
 
-Currently, two official plugins are available:
+## 📦 Components
+1. **InputField**
+   - Flexible input component with multiple states (error, disabled, loading).
+   - Variants: `filled`, `outlined`, `ghost`.
+   - Sizes: `sm`, `md`, `lg`.
+   - Optional features: clear button, password toggle.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+2. **DataTable**
+   - Displays tabular data with column sorting.
+   - Row selection (single & multiple).
+   - Loading and empty states.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🛠️ Tech Stack
+- React + TypeScript
+- TailwindCSS
+- Storybook (documentation)
+- Jest + React Testing Library (basic tests)
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+this is folder structer 
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+<img width="319" height="961" alt="image" src="https://github.com/user-attachments/assets/2c241920-4413-4bf1-a523-2427eacd0af8" />
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+---
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 🚀 Getting Started
+
+### 1. Clone the repository
+```bash
+git clone https://github.com/YOUR_USERNAME/my-ui-components.git
+cd vite-project1
+
+npm install
+
+npm run storybook
+
+
+npm run dev
+
+
+npm run test
+
+
+npm run storybook
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+---
+
+## 📂 Folder Structure
