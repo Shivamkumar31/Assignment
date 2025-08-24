@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+
+body {
+  background: linear-gradient(to bottom, #d7ccc8, #fff3e0);
+  margin: 0;
+  font-family: "Inter", Arial, sans-serif;
+}
