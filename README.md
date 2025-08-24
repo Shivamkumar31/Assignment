@@ -51,6 +51,10 @@ npm run test
 npm run storybook
 
 
+this ui output ::
+
+
+<img width="1919" height="881" alt="image" src="https://github.com/user-attachments/assets/d2f5f744-1b77-41e0-a18f-87ca4de42b6f" />
 
 
 
@@ -63,6 +67,6 @@ npm run storybook
 
 
 
----
 
-## 📂 Folder Structure
+
+
